@@ -1,8 +1,12 @@
 Welcome to the gea-waves wiki!
 
-* [[https://openfoamwiki.net/index.php/Installation/Linux/OpenFOAM-2.3.0/Ubuntu#Ubuntu_14.04]]
-* [[https://github.com/OpenFOAM/OpenFOAM-2.3.x]]
+* [[Instalación de OpenFOAM en Ubuntu (14.04)|https://openfoamwiki.net/index.php/Installation/Linux/OpenFOAM-2.3.0/Ubuntu#Ubuntu_14.04]]
+* [[OpenFOAM en GitHub|https://github.com/OpenFOAM/OpenFOAM-2.3.x]]
 * [[http://www.openfoam.org/download/git.php]]
 
-* [[http://ihfoam.ihcantabria.com/]]
+* [[ihfoam.ihcantabria.com|http://ihfoam.ihcantabria.com/]]: [[Guide|http://openfoamwiki.net/index.php/Contrib/IHFOAM]]
+  * [[IH2VOF|http://ih2vof.ihcantabria.com/]], la [[GUI|http://ih2vof.ihcantabria.com/gui]] está hecha en MATLAB. ¿Sólo la GUI, o IH2VOF es una implementación independiente de OHFOAM?
+  * [[Pablo Higuera|http://www.ihcantabria.com/es/personal-ih/item/586-pablo-higuera]], [[phicau|https://github.com/phicau]], mantenedor del repositorio [[IHFOAM en GitHub|https://github.com/phicau/IHFOAM]]
+  * [[Grupo en LinkedIn de antiguos alumnos del IHCantabria|https://www.linkedin.com/groups/Antiguos-Alumnos-IHCantabria-4506706?trk=myg_ugrp_ovr]]
+  * [[Máster Universitario en Gestión Integrada de Zonas Costeras|http://www.unican.es/WebUC/catalogo/planes/detalle_od.asp?id=44&cad=2014]] 
 * [[http://www.totalsim.us]]
