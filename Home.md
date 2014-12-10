@@ -9,6 +9,7 @@ Welcome to the gea-waves wiki!
   * [[Three-dimensional interaction of waves and porous coastal structures using OpenFOAM®. Part II: Application|http://www.sciencedirect.com/science/article/pii/S0378383913001464]]
   * [[IH2VOF|http://ih2vof.ihcantabria.com/]], la [[GUI|http://ih2vof.ihcantabria.com/gui]] está hecha en MATLAB. ¿Sólo la GUI, o IH2VOF es una implementación independiente de OHFOAM?
   * [[Pablo Higuera|http://www.ihcantabria.com/es/personal-ih/item/586-pablo-higuera]], [[phicau|https://github.com/phicau]], mantenedor del repositorio [[IHFOAM en GitHub|https://github.com/phicau/IHFOAM]]
+  * [[https://www.linkedin.com/groups/IHFOAM-4548979?home=&gid=4548979]]
   * [[Grupo en LinkedIn de antiguos alumnos del IHCantabria|https://www.linkedin.com/groups/Antiguos-Alumnos-IHCantabria-4506706?trk=myg_ugrp_ovr]]
   * [[Máster Universitario en Gestión Integrada de Zonas Costeras|http://www.unican.es/WebUC/catalogo/planes/detalle_od.asp?id=44&cad=2014]] 
 * [[http://www.totalsim.us]]
