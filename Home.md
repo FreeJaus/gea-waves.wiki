@@ -4,7 +4,8 @@ Welcome to the gea-waves wiki!
 * [[OpenFOAM en GitHub|https://github.com/OpenFOAM/OpenFOAM-2.3.x]]
 * [[http://www.openfoam.org/download/git.php]]
 
-* [[ihfoam.ihcantabria.com|http://ihfoam.ihcantabria.com/]]: [[Guide|http://openfoamwiki.net/index.php/Contrib/IHFOAM]]
+* [[ihfoam.ihcantabria.com|http://ihfoam.ihcantabria.com/]]: "What makes IHFOAM 2.0 different from the rest of solvers is a wide collection of boundary conditions which handle wave generation and active absorption at the boundaries."
+  * [[Guide|http://openfoamwiki.net/index.php/Contrib/IHFOAM]]
   * [[IH2VOF|http://ih2vof.ihcantabria.com/]], la [[GUI|http://ih2vof.ihcantabria.com/gui]] está hecha en MATLAB. ¿Sólo la GUI, o IH2VOF es una implementación independiente de OHFOAM?
   * [[Pablo Higuera|http://www.ihcantabria.com/es/personal-ih/item/586-pablo-higuera]], [[phicau|https://github.com/phicau]], mantenedor del repositorio [[IHFOAM en GitHub|https://github.com/phicau/IHFOAM]]
   * [[Grupo en LinkedIn de antiguos alumnos del IHCantabria|https://www.linkedin.com/groups/Antiguos-Alumnos-IHCantabria-4506706?trk=myg_ugrp_ovr]]
