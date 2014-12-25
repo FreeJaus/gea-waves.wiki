@@ -14,3 +14,4 @@ Welcome to the gea-waves wiki!
   * [[Grupo en LinkedIn de antiguos alumnos del IHCantabria|https://www.linkedin.com/groups/Antiguos-Alumnos-IHCantabria-4506706?trk=myg_ugrp_ovr]]
   * [[Máster Universitario en Gestión Integrada de Zonas Costeras|http://www.unican.es/WebUC/catalogo/planes/detalle_od.asp?id=44&cad=2014]] 
 * [[http://www.totalsim.us]]
+* [[Ensayo casero OWC + turbina Wells|http://owcwaveenergy.weebly.com/our-demonstrations.html]]
