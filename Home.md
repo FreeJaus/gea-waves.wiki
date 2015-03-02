@@ -1,9 +1,9 @@
 Welcome to the gea-waves wiki!
 
--OBJETO
+* OBJETO
 Representar olas en un tanque (generando el movimiento de la masa del fluido mediante una pala) y la interacción de estas con un modelo de aprovechamiento de energía olamotriz, el de Columna Oscilante de Agua (OWC, Oscillating Water Column). Para ello se analizará la masa de agua dentro de la cámara así como el efecto de la presión de aire. Se experimentará en el laboratorio para calibrar y validar el modelo, además de llevar a cabo un análisis computacional donde se convergerán los resultados a los experimentales.
 
--SIMULACIÓN
+*SIMULACIÓN
 Para comenzar con el cálculo computacional de los casos se usará un portátil con procesador Intel "Core i7-4510U", RAM de 8GB, disco duro de 1TB y tarjeta gráfica integrada Geforce 820M de 2GB de memoria.    
 
 Dado que el sistema operativo integrado es un Windows 8.1, de entre las alternativas halladas para instalar el software OpenFOAM se opta por instalar una máquina virtual:
