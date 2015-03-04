@@ -2,11 +2,11 @@ Welcome to the gea-waves wiki!
 
 _OBJETO Y ANÁLISIS PREVIO_
 
-Representar olas en un tanque (generando el movimiento de la masa del fluido mediante una pala) y la interacción de estas con un modelo de aprovechamiento de energía olamotriz, el de Columna Oscilante de Agua (Oscillating Water Column, OWC). Para ello se analizará la masa de agua dentro de la cámara así como el efecto de la presión de aire. 
+Representar olas en un tanque (generando el movimiento de la masa del fluido mediante una pala) y la interacción de estas con un modelo de aprovechamiento de energía olamotriz, el de Columna Oscilante de Agua _(Oscillating Water Column, OWC)_. Para ello se analizará la masa de agua dentro de la cámara así como el efecto de la presión de aire. 
 
 Se experimentará en el laboratorio para calibrar y validar el modelo, además de llevar a cabo un análisis computacional donde se convergerán los resultados a los experimentales.
 
-Se intentará en la medida de lo posible que los programas utilizados sean de libre uso y compartidos. Por ello el software que se empleará para el cálculo computacional (Computational Fluid Dinamics, CFD) será el **OpenFOAM**, bajo la licencia: [[it is produced by OpenCFD Ltd and is freely available and open source, licensed under the GNU General Public Licence|http://www.openfoam.com/legal/licence.php]] 
+Se intentará en la medida de lo posible que los programas utilizados sean de libre uso, compartidos y replicables. Por ello el software que se empleará para el cálculo computacional (Computational Fluid Dinamics, CFD) será el **OpenFOAM**, bajo la licencia: _[[it is produced by OpenCFD Ltd and is freely available and open source, licensed under the GNU General Public Licence|http://www.openfoam.com/legal/licence.php]]_ 
 
 Para más información sobre el programa:
   
@@ -22,7 +22,7 @@ De entre la información encontrada entorno al OpenFOAM hay que destacar el desa
     * [[https://www.linkedin.com/groups/IHFOAM-4548979?home=&gid=4548979]]
     * [[Grupo en LinkedIn de antiguos alumnos del IHCantabria|https://www.linkedin.com/groups/Antiguos-Alumnos-IHCantabria-4506706?trk=myg_ugrp_ovr]]
 
-* **Totalslim**: enfocado a los diseños industriales y en particular a los "motorsports" y automoción aerodinámica. 
+* **Totalslim**: enfocado a los diseños industriales y en particular a los _"motorsports"_ y automoción aerodinámica. 
 
    * [[http://www.totalsim.us/company]]
 
@@ -40,7 +40,7 @@ Tras buscar el Linux más adecuado, visto que Lubuntu es compatible con dicho pr
 
 De entre las diferentes versiones del OpenFOAM, como posteriormente se quiere implementar el IHFOAM, por recomedación del desarrollador principal, se lleva a cabo la instalación del **OpenFOAM 2.2.2** siguiendo los pasos del siguiente enlace:
   
-  1. [[Instalación de OpenFOAM en Ubuntu (14.04)|https://openfoamwiki.net/index.php/Installation/Linux/OpenFOAM-2.2.2/Ubuntu]]. Para poder visualizar los resultados se debe completar la instalación con el software de ParaView 3.12.0, compatible con OpenFOAM y habiendo instalado los paquetes de Third Party.
+  1. [[Instalación de OpenFOAM en Ubuntu (14.04)|https://openfoamwiki.net/index.php/Installation/Linux/OpenFOAM-2.2.2/Ubuntu]]. Para poder visualizar los resultados se debe completar la instalación con los paquetes de Third Party y así obtener el software de ParaView 3.12.0, compatible con OpenFOAM.
 
   2. Descargar el archivo desde el respositorio de GitHub: [[https://github.com/OpenFOAM/OpenFOAM-2.2.x]]
 
@@ -48,40 +48,36 @@ En caso de querer descargar y compilar la última versión de OpenFOAM:
 
    * [[http://www.openfoam.org/download/git.php]]
 
-Para aprender a utilizarlo, se dispone de una guía online:
-
- * [[http://www.openfoam.org/docs/user/index.php]]
+  3. Para aprender a utilizarlo, se dispone de una guía online: [[http://www.openfoam.org/docs/user/index.php]]
 
 Para la instalación del **IHFOAM** el procedimiento es parecido:
 
-  1.  [[Detailed instructions on how to download, compile and run the code can be found in the following wiki site|http://openfoamwiki.net/index.php/Contrib/IHFOAM]]
+  1.  _[[Detailed instructions on how to download, compile and run the code can be found in the following wiki site|http://openfoamwiki.net/index.php/Contrib/IHFOAM]]_
 
-  2.  [[The source code can be accessed at GitHub|https://github.com/phicau/IHFOAM]]
+  2.  _[[The source code can be accessed at GitHub|https://github.com/phicau/IHFOAM]]_
 
-  3.  [[Documentation files and tutorials, also for free, when you register|http://ihfoam.ihcantabria.com/source-download/]]
+  3.  _[[Documentation files and tutorials, also for free, when you register|http://ihfoam.ihcantabria.com/source-download/]]_
 
-También se dispone de una guía online para comprender con más detalle cada paso:
-
- * [[http://openfoamwiki.net/index.php/Contrib/IHFOAM]]
+También se dispone de una guía online para comprender con más detalle cada paso: [[http://openfoamwiki.net/index.php/Contrib/IHFOAM]]
 
 Para implementar una geometría diferente se encontró la compatibilidad entre OpenSCAD - Blender - OpenFOAM.
 
-**OpenSCAD**: permite exportar geometrías en formato .stl, además, usa la licencia [[GNU GPL|http://es.wikipedia.org/wiki/GNU_General_Public_License]] y se trata del programa que habitualmente es utilizado para llevar a cabo impresiones en 3D.
+**OpenSCAD**: permite exportar geometrías en formato .stl, además de usar la licencia _[[GNU GPL|http://es.wikipedia.org/wiki/GNU_General_Public_License]]_ y se trata del programa que habitualmente es utilizado para llevar a cabo impresiones en 3D.
 
-Para entender su manejo se puede acceder a la guía publicada en: 
-
-[[OpenSCAD User Manual|http://www.openscad.org/documentation.html]]
+Para entender su manejo se puede acceder a la guía publicada en: [[OpenSCAD User Manual|http://www.openscad.org/documentation.html]]
 
 Para los usuarios que no tengan amplios conocimientos en la programación se recomienda consultar el artículo publicado por [[Jeremie Francois|https://plus.google.com/u/0/+JeremieFrancois/posts]]:
 
   * [[http://www.tridimake.com/2014/09/how-to-use-openscad-tricks-and-tips-to.html]]
 
-En un blog independiente sobre las mejoras en el diseño 3D, diseñadores 3D y tecnología _FDM_: [[3D printer improvements. From the community for the community, mostly via a heavily modified Ultimaker|http://www.tridimake.com/]]
+En un blog independiente sobre las mejoras en el diseño 3D, diseñadores 3D y tecnología _FDM_: _[[3D printer improvements. From the community for the community, mostly via a heavily modified Ultimaker|http://www.tridimake.com/]]_
 
-**Blender**: Se puede importar la geometría creada en OpenSCAD importando el archivo .stl, así mismo, es capaz de crear el diccionario _snappyHexMeshDict_ lo que le permite al usuario tener total control sobre las características de cada línea donde se detalla la malla, resolución, denominación...
-  
+**Blender**: Se puede importar la geometría creada en OpenSCAD importando el archivo .stl, así mismo, de entre las opciones para compatibilizarlo con OpenFOAM: [[SwiftBlock y SwiftSnap|https://openfoamwiki.net/index.php/Blender]], se selecciona el segundo ya que es capaz de crear el [[diccionario _snappyHexMeshDict_ lo que le permite al usuario tener total control sobre las características de cada línea donde se detalla la malla, resolución, denominación, etc.|https://openfoamwiki.net/index.php/Contrib/SwiftSnap]]
+
+Para ello se debe descargar el paquete de GitHub y añadirlo en Blender para que este automáticamente genere archivos relevantes 
+
 http://ih2vof.ihcantabria.com/
- * [[IH2VOF|http://ih2vof.ihcantabria.com/]], la [[GUI|http://ih2vof.ihcantabria.com/gui]] está hecha en MATLAB. ¿Sólo la GUI, o IH2VOF es una implementación independiente de OHFOAM?
+ * [[IH2VOF|http://ih2vof.ihcantabria.com/]], la [[GUI|http://ih2vof.ihcantabria.com/gui]] está hecha en MATLAB. 
   
 Artículos relacionados:
 
