@@ -26,6 +26,8 @@ De entre la información encontrada entorno al OpenFOAM hay que destacar el desa
 
    * [[http://www.totalsim.us/company]]
 
+* **OpenFOAM** : [[Run-time post-processing|http://hmf.enseeiht.fr/travaux/projnum/content/openfoam-run-time-post-processing]], trabajo realizado por tres alumnos de la escuela pública de ingeniería [[INP ENSEEIHT|http://www.enseeiht.fr/fr/l-inp-enseeiht.html]]
+
 **MASTER** relacionado al que podría optarse para profundizar en la temática y manejo de los programas.
  
  * [[Máster Universitario en Gestión Integrada de Zonas Costeras|http://www.unican.es/WebUC/catalogo/planes/detalle_od.asp?id=44&cad=2014]] 
@@ -49,6 +51,10 @@ En caso de querer descargar y compilar la última versión de OpenFOAM:
    * [[http://www.openfoam.org/download/git.php]]
 
   3. Para aprender a utilizarlo, se dispone de una guía online: [[http://www.openfoam.org/docs/user/index.php]]
+
+Así mismo para entender el manejo del software ParaView que permite visualizar los resultados de geometría, mallado y simmulación del fluido:
+
+[[http://www.bu.edu/tech/support/research/training-consulting/online-tutorials/paraview/]]
 
 Para la instalación del **IHFOAM** el procedimiento es parecido:
 
@@ -74,10 +80,27 @@ En un blog independiente sobre las mejoras en el diseño 3D, diseñadores 3D y t
 
 **Blender**: Se puede importar la geometría creada en OpenSCAD importando el archivo .stl, así mismo, de entre las opciones para compatibilizarlo con OpenFOAM: [[SwiftBlock y SwiftSnap|https://openfoamwiki.net/index.php/Blender]], se selecciona el segundo ya que es capaz de crear el [[diccionario _snappyHexMeshDict_ lo que le permite al usuario tener total control sobre las características de cada línea donde se detalla la malla, resolución, denominación, etc.|https://openfoamwiki.net/index.php/Contrib/SwiftSnap]]
 
-Para ello se debe descargar el paquete de GitHub y añadirlo en Blender para que este automáticamente genere archivos relevantes 
+Para ello se debe descargar el paquete de [[GitHub|https://github.com/nogenmyr/swiftSnap.git]] y añadirlo en Blender para que este automáticamente genere los paquetes complementarios.
 
-http://ih2vof.ihcantabria.com/
- * [[IH2VOF|http://ih2vof.ihcantabria.com/]], la [[GUI|http://ih2vof.ihcantabria.com/gui]] está hecha en MATLAB. 
+* Amplia información sobre el funcionamiento de Blender:
+
+[[http://wiki.blender.org/index.php/Doc:ES/2.4/Books/Essential_Blender]]
+
+* Trabajo sobre el desarrollo de un tutorial de Blender, realizado por tres alumnos de la Universidad de Coruña en la especialidad de Tecnologías de la Información y las Comunicaciones:
+
+[[http://sabia.tic.udc.es/gc/Contenidos%20adicionales/trabajos/Tutoriales/blender/cuatro_dos.html]]
+
+* Curso Básico de Blender por el Dr. Carlos González Morcillo Profesor Titular de la Escuela Superior de Informática Universidad de Castilla-La Mancha y Blender Foundation Certified Trainer:
+
+[[http://www.esi.uclm.es/www/cglez/fundamentos3D/02.01.Introduccion.html]]
+
+* También Wikilibros (Libros libres para un mundo libre) contiene información sobre el manejo de Blender:
+
+[[http://es.wikibooks.org/wiki/Blender_3D:_novato_a_profesional/Detallando_una_persona_simple_1]]
+
+**IH2VOF**: [[solves the two-dimensional wave flow for hybrid domains in a coupled NS-type equation system, at the clear-fluid region (outside the porous media) and inside the porous media by the resolution of the Volume-Averaged Reynolds Averaged Navier-Stokes (VARANS) equations. Turbulence is modelled using a k-ε model for both the clear-fluid region and the porous media region.|http://ih2vof.ihcantabria.com/]]
+ 
+*  features a bilingual [[GUI|http://ih2vof.ihcantabria.com/gui]] (English/Spanish) which integrates the whole working methodology in an all-in-one environment. 
   
 Artículos relacionados:
 
