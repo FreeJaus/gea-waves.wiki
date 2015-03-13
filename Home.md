@@ -26,7 +26,8 @@ De entre la información encontrada entorno al OpenFOAM hay que destacar el desa
 
    * [[http://www.totalsim.us/company]]
 
-* **OpenFOAM** : [[Run-time post-processing|http://hmf.enseeiht.fr/travaux/projnum/content/openfoam-run-time-post-processing]], trabajo realizado por tres alumnos de la escuela pública de ingeniería [[INP ENSEEIHT|http://www.enseeiht.fr/fr/l-inp-enseeiht.html]]
+* **OpenFOAM** : [[Run-time post-processing|http://hmf.enseeiht.fr/travaux/projnum/content/openfoam-run-time-post-processing]], trabajo realizado por tres alumnos de la escuela pública de ingeniería [[INP ENSEEIHT|http://www.enseeiht.fr/fr/l-inp-enseeiht.html]], y publicado dentro del área: _"Formation d'ingénieurs en
+Hydraulique et Mécanique des Fluides"_. 
 
 **MASTER** relacionado al que podría optarse para profundizar en la temática y manejo de los programas.
  
@@ -100,7 +101,7 @@ Para ello se debe descargar el paquete de [[GitHub|https://github.com/nogenmyr/s
 
 **IH2VOF**: [[solves the two-dimensional wave flow for hybrid domains in a coupled NS-type equation system, at the clear-fluid region (outside the porous media) and inside the porous media by the resolution of the Volume-Averaged Reynolds Averaged Navier-Stokes (VARANS) equations. Turbulence is modelled using a k-ε model for both the clear-fluid region and the porous media region.|http://ih2vof.ihcantabria.com/]]
  
-*  features a bilingual [[GUI|http://ih2vof.ihcantabria.com/gui]] (English/Spanish) which integrates the whole working methodology in an all-in-one environment. 
+* IH2VOF features a bilingual [[GUI|http://ih2vof.ihcantabria.com/gui]] (English/Spanish) which integrates the whole working methodology in an all-in-one environment. 
   
 Artículos relacionados:
 
